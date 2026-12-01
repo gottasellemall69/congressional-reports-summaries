@@ -16,7 +16,7 @@
     "lucide-react": "^0.479.0",
     "mongodb": "^6.22.0",
     "next": "^16.4.5",
-    "npm": ">=9.6.2",
+    "npm": ">=12.2.3",
     "openai": "^7.64.0",
     "pdf-parse": "^1.1.4",
     "react": "^19.3.1",
@@ -25,7 +25,7 @@
   "devDependencies": {
     "@eslint/eslintrc": "^3.3.7",
     "eslint-config-next": "16.2.4",
-    "postcss": "^8.5.32",
+    "postcss": "^8.5.34",
     "tailwindcss": "^3.4.19"
   },
   "overrides": {
